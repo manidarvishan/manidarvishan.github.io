@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="55%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+    <linearGradient id="starGrad" x1="256" y1="150" x2="256" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <circle cx="400" cy="112" r="54" fill="#FFFFFF" fill-opacity="0.14" />
+  <circle cx="110" cy="400" r="70" fill="#FFFFFF" fill-opacity="0.1" />
+  <path
+    d="M126 142C126 116.595 146.595 96 172 96H340C365.405 96 386 116.595 386 142V284C386 309.405 365.405 330 340 330H228L164 388C156.971 394.374 146 389.386 146 379.898V330H172C146.595 330 126 309.405 126 284V142Z"
+    fill="#FFFFFF"
+  />
+  <path
+    d="M256 144L276.6 185.7L322.6 192.4L289.3 224.8L297.2 270.6L256 249L214.8 270.6L222.7 224.8L189.4 192.4L235.4 185.7L256 144Z"
+    fill="url(#starGrad)"
+    stroke="#D97706"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+</svg>
